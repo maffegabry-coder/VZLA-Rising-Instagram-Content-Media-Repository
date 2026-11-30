@@ -55,3 +55,6 @@ pexels-7360526-cuyagua-sunset.jpg | https://images.pexels.com/photos/7360526/pex
 pexels-40226511-caracas-street.jpg | https://images.pexels.com/photos/40226511/pexels-photo-40226511.jpeg?auto=compress&cs=tinysrgb&w=2000
 pexels-35434654-falcon-beach2.jpg | https://images.pexels.com/photos/35434654/pexels-photo-35434654.jpeg?auto=compress&cs=tinysrgb&w=2000
 pexels-40440586-coro-dunes.jpg | https://images.pexels.com/photos/40440586/pexels-photo-40440586.jpeg?auto=compress&cs=tinysrgb&w=2000
+pexels-36769598-maracaibo-aerial.jpg | https://images.pexels.com/photos/36769598/pexels-photo-36769598.jpeg?auto=compress&cs=tinysrgb&w=2000
+pexels-36769600-maracaibo-lake.jpg | https://images.pexels.com/photos/36769600/pexels-photo-36769600.jpeg?auto=compress&cs=tinysrgb&w=2000
+pexels-7360542-yuruani.jpg | https://images.pexels.com/photos/7360542/pexels-photo-7360542.jpeg?auto=compress&cs=tinysrgb&w=2000
