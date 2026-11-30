@@ -61,3 +61,8 @@ Hola! Somos @vzla_rising, una revista digital sobre turismo, hospitality e inver
 ## IMF check (02/11/2026)
 - IMF WEO Oct 2026 Table A4: Venezuela 7.0% in 2027 is second in Latin America and the Caribbean after Guyana (16.8%). The @dnewsok ranking omits Guyana, Suriname and others. Published as P05 with the corrected claim.
 - Instagram profiles not opened on 02/11/2026 (no browser tools in the scheduled run); web sources used instead.
+
+## Week of 7 Dec 2026 (checked 30/11/2026)
+- Instagram profiles not opened (no browser tools in the scheduled run); web sources used instead.
+- Used: Venecapital startup map + Cashea rounds (from @ecosistemag, @startupvenezuela_ summit) as P18; BCV Q3 GDP +7.42% as P17; Maracaibo as P16 (Llanos still without sunny verified photos).
+- Parked: FITVEN 2026 (Caracas, 4 to 6 Dec, outcome unknown on 30 Nov); La Tortuga tourism projects and IDB talks (27 Nov statement, no amounts); Maiquetía main runway repair, target Q1 2027 (needs a second source); Startup World Cup Caracas, 250 startups (Descifrado, 5 Nov).
