@@ -66,3 +66,9 @@ Hola! Somos @vzla_rising, una revista digital sobre turismo, hospitality e inver
 - Instagram profiles not opened (no browser tools in the scheduled run); web sources used instead.
 - Used: Venecapital startup map + Cashea rounds (from @ecosistemag, @startupvenezuela_ summit) as P18; BCV Q3 GDP +7.42% as P17; Maracaibo as P16 (Llanos still without sunny verified photos).
 - Parked: FITVEN 2026 (Caracas, 4 to 6 Dec, outcome unknown on 30 Nov); La Tortuga tourism projects and IDB talks (27 Nov statement, no amounts); Maiquetía main runway repair, target Q1 2027 (needs a second source); Startup World Cup Caracas, 250 startups (Descifrado, 5 Nov).
+
+## Week of 14 Dec 2026 (checked 07/12/2026)
+- Instagram profiles not opened (no browser tools in the scheduled run); web sources used instead. None of the three topics came directly from a radar account post.
+- Used: Canaima (P19, Llanos and Santa Teresa still without licensed photos); online visa + Panama visa dropped + Visit Margarita card (P20, from FITVEN 4-6 Dec coverage); Eurobuilding El Tigre occupancy + Fenahoven refurbishment cost (P21).
+- Parked: Delta Air Lines return (plans only since Sept, no start date); proposal to move holidays to Fridays (no legal instrument yet); Chevron 2027 capex US$19bn (oil, Bloomberg via Banca y Negocios 3 Dec); Ecoanalítica 12.3% GDP 2027 vs Oikos "double digits for one or two years only"; Oliveros consumption +16% in 2027.
+- Pexels: Gran Sabana, Coro, Mochima, Cumaná searches blocked this run; only 2 verified Canaima/Gran Sabana photos (7360544, 7360542).

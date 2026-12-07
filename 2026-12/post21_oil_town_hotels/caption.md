@@ -4,7 +4,7 @@
 
 87%. That was occupancy at the Eurobuilding in El Tigre, Anzoátegui, in October 2026, up from 35% a year earlier, according to the hotel group's CEO.
 
-El Tigre sits in the Orinoco oil belt, and oil service companies are arriving. Bloomberg reports furnished rents there up 33% since January. The national picture is calmer: Fenahoven, the hotel federation, put average occupancy at 32% in March. Its estimate for updating a three-star hotel with under 100 rooms is US$500,000 to US$1 million, before backup power and water.
+El Tigre sits in the Orinoco oil belt, and oil service companies are arriving. Bloomberg reports furnished rents there up 33% since January. The national picture is calmer: Fenahoven, the hotel federation, put average occupancy at 32% in March. Its estimate for updating a three-star hotel with under 100 rooms is US$500,000 to US$1 million, and backup power and water remain extra costs.
 
 For now, rooms follow the rigs. Which city would you renovate in?
 
