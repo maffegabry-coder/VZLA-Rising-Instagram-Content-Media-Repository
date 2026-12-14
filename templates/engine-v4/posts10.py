@@ -80,7 +80,7 @@ p23 = [
   <div class=kick>International flights</div>
   <div class=num style="font-size:300px">180</div>
   <div class=h style="font-size:88px;margin-top:24px">a week, <em>this December</em></div>
-  <div class=p>Up from 103 a year earlier, per ALAV.</div></div>''',
+  <div class=p>Up from 103 in October 2025, per ALAV.</div></div>''',
   'Sources: ALAV via El Nacional, 4 Dec 2026; Infobae, 19 Oct 2026. El &Aacute;vila. Photo: Juan Carlos Fern&aacute;ndez Alem&aacute;n / Pexels', 'pexels-39879583-avila.jpg', '50% 45%', veil=DV)),
  ('slide04', slide('photo', L2, 4, T2, '''<div class=txt>
   <div class=kick>Holiday season</div>
