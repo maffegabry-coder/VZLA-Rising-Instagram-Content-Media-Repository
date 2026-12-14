@@ -72,3 +72,8 @@ Hola! Somos @vzla_rising, una revista digital sobre turismo, hospitality e inver
 - Used: Canaima (P19, Llanos and Santa Teresa still without licensed photos); online visa + Panama visa dropped + Visit Margarita card (P20, from FITVEN 4-6 Dec coverage); Eurobuilding El Tigre occupancy + Fenahoven refurbishment cost (P21).
 - Parked: Delta Air Lines return (plans only since Sept, no start date); proposal to move holidays to Fridays (no legal instrument yet); Chevron 2027 capex US$19bn (oil, Bloomberg via Banca y Negocios 3 Dec); Ecoanalítica 12.3% GDP 2027 vs Oikos "double digits for one or two years only"; Oliveros consumption +16% in 2027.
 - Pexels: Gran Sabana, Coro, Mochima, Cumaná searches blocked this run; only 2 verified Canaima/Gran Sabana photos (7360544, 7360542).
+
+## Week of 21 Dec 2026 (checked 14/12/2026)
+- Instagram profiles not opened (no browser tools in the scheduled run); web sources used instead. Fenahoven hotel-chain talks credited via @bancaynegocios (P24).
+- Used: Los Roques nature angle (P22); January routes LATAM 3 Jan, United 12 Jan, American 15 Jan + ALAV 180 weekly (P23); Tourism Ministry 1.605m arrivals to Oct + FITVEN + UN Tourism deal (P24).
+- Parked: Coro and Médanos de Coro (facts verified on UNESCO: founded 1527, inscribed 1993, ~602 historic earthen buildings; Médanos 91 km2, dunes up to 40 m) but Pexels pages blocked from the sandbox and no verified sunny Coro photo; Viva Aerobus Cancún (no date); JetBlue (interest only).
