@@ -77,3 +77,9 @@ Hola! Somos @vzla_rising, una revista digital sobre turismo, hospitality e inver
 - Instagram profiles not opened (no browser tools in the scheduled run); web sources used instead. Fenahoven hotel-chain talks credited via @bancaynegocios (P24).
 - Used: Los Roques nature angle (P22); January routes LATAM 3 Jan, United 12 Jan, American 15 Jan + ALAV 180 weekly (P23); Tourism Ministry 1.605m arrivals to Oct + FITVEN + UN Tourism deal (P24).
 - Parked: Coro and Médanos de Coro (facts verified on UNESCO: founded 1527, inscribed 1993, ~602 historic earthen buildings; Médanos 91 km2, dunes up to 40 m) but Pexels pages blocked from the sandbox and no verified sunny Coro photo; Viva Aerobus Cancún (no date); JetBlue (interest only).
+
+## Week of 28 Dec 2026 (checked 21/12/2026)
+- Instagram profiles not opened (no browser tools in the scheduled run); web sources used instead.
+- Used: Morrocoy national park (P25); Margarita holiday season, chamber projections 100% / 200k visitors (P26); 2027 forecasts Ecoanalítica 13.7% vs IMF 7.0% vs official 6-10% + power bottleneck (P27, from @ecoanalitica).
+- Pexels photo lookup blocked this run: only photos already in the repo and in image-licenses.csv were used.
+- Parked: CEPAL Balance Preliminar (16 Dec) 6.5% for 2026, 2027 Venezuela figure not found in December sources; IDB US$2.87bn approved 11 Dec (Bloomberg Línea); PDVSA target ~1.5m b/d in 2027.
